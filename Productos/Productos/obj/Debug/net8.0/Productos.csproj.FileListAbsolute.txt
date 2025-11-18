@@ -1,0 +1,14 @@
+C:\Proyectos\Productos\Productos\bin\Debug\net8.0\Productos.exe
+C:\Proyectos\Productos\Productos\bin\Debug\net8.0\Productos.deps.json
+C:\Proyectos\Productos\Productos\bin\Debug\net8.0\Productos.runtimeconfig.json
+C:\Proyectos\Productos\Productos\bin\Debug\net8.0\Productos.dll
+C:\Proyectos\Productos\Productos\bin\Debug\net8.0\Productos.pdb
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.AssemblyInfoInputs.cache
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.AssemblyInfo.cs
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.csproj.CoreCompileInputs.cache
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.dll
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\refint\Productos.dll
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.pdb
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\Productos.genruntimeconfig.cache
+C:\Proyectos\Productos\Productos\obj\Debug\net8.0\ref\Productos.dll
